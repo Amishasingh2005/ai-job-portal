@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <h2 class="mb-4">
+        Welcome Recruiter, {{ user.username }}
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-6">
+
+            <div class="card shadow text-center">
+
+                <div class="card-body">
+
+                    <h1>{{ total_jobs }}</h1>
+
+                    <h5>Total Jobs Posted</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="card shadow text-center">
+
+                <div class="card-body">
+
+                    <h1>{{ total_applicants }}</h1>
+
+                    <h5>Total Applicants</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="mt-4">
+
+        <a href="{% url 'create_job' %}"
+           class="btn btn-primary">
+
+           Create Job
+
+        </a>
+
+        <a href="{% url 'my_jobs' %}"
+           class="btn btn-success">
+
+           My Jobs
+
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

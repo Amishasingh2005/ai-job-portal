@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>My Profile</h2>
+
+<p>Username: {{ user.username }}</p>
+
+<p>Email: {{ user.email }}</p>
+
+<p>Role: {{ user.role }}</p>
+
+<p>Phone: {{ user.phone }}</p>
+
+{% if user.resume %}
+<a href="{{ user.resume.url }}">View Resume</a>
+{% endif %}
+
+<h4>Extracted Skills</h4>
+
+<p>{{ user.skills }}</p>
+
+<a href="{% url 'edit_profile' %}"class="btn btn-primary">Edit Profil</a>
+
+{% endblock %}
